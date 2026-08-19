@@ -4,7 +4,9 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "install:all": "npm install && npm install --prefix frontend",
+    "dev:frontend": "cd ./frontend && npm run dev",
+    "dev": "concurrently \"node index.js\" \"npm run dev:frontend\""
   },
   "keywords": [],
   "author": "",
@@ -14,5 +16,9 @@
     "axios": "^1.19.0",
     "cors": "^2.8.6",
     "express": "^5.2.1"
+  },
+  "devDependencies": {
+    "concurrently": "^10.0.5",
+    "cross-env": "^10.1.0"
   }
 }
