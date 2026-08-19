@@ -1,4 +1,5 @@
 import express from "express"; // Importa a biblioteca express com funcionalidades de criar rotas e requisições HTTP
+import { corsConfig } from "./config/cors.js";
 import dispositivosRouter from "./routes/dispositivos.js";
 
 const app = express(); // Objeto principal para gerar rotas, middlewares ligar o servidor
@@ -6,6 +7,7 @@ const PORTA = 3600; // Número da PORTA onde o servidor vai escutar as requisiç
 
 
 app.use(express.json());
+app.use(corsConfig)
 
 app.get("/", (req, res) => {
     res.json({'message': 'servidor iniciado'});
