@@ -5,6 +5,6 @@ export const Input = ({innertxt, type, value, onChange}) => {
         value={value}
         placeholder={innertxt}
         onChange={onChange}
-        className='p-[10px] rounded-sm w-auto border-[2px] border-black rounded-sm text-white'/>
+        className='p-[10px] rounded-sm w-[40%] border-[2px] border-black rounded-sm text-white'/>
     )
 }
