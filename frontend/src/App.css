@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+* {
+  font-family: 'Jetbrains Mono';
+  margin: 10px 0;
+}
+
+
+html {
+  height: 100vh;
+  padding: 10px;
+  background-color: #222222;
+}
